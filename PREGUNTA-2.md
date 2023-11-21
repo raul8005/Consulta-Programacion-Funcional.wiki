@@ -5,7 +5,7 @@ Para resolver las integrales.
 
 1. Aquí se define una función (integral1) que toma un parámetro x de tipo Double y devuelve un resultado de tipo Double. 
 
-![image](https://github.com/raul8005/Consulta-Programacion-Funcional/assets/115649621/7e292de3-4b92-4412-8d18-30aff36e9878)
+![image](https://github.com/raul8005/Consulta-Programacion-Funcional/assets/115649621/a7a6422b-d259-4e08-82ea-d6049d2968ab)
 
 2. Se calcula la integral enviando como parámetros los limites superior e inferior, que en este caso son a y b.
 
