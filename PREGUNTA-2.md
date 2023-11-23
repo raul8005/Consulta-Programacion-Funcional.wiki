@@ -1,6 +1,8 @@
 
 *Pregunta Nro.2*
 
+2. Aproxima el valor de las siguientes integrales definidas usando la función integración creada en el paso 1.
+
 Para resolver las integrales.
 
 1. Aquí se define una función (integral1) que toma un parámetro x de tipo Double y devuelve un resultado de tipo Double. 
