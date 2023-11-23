@@ -17,8 +17,10 @@ Donde:
 
 *(b-a)*: representa la longitud del intervalo (a,b)
 *f(a):* Este término representa el valor de la función en el extremo izquierdo del intervalo a.
-* (4 * f((a+b)/2) y f(b)* Se multiplica por 4 el valor de la función, se reemplazo x con su equivalente (a+b)/2 y se evalúa la función f(x) en los puntos a y b, respectivamente. 
-*(f(b) )/6)*
+*(4 * f((a+b)/2) * Se multiplica por 4 el valor de la función, se reemplazo x con su equivalente (a+b)/2 y se evalúa la función f(x) en los puntos a y b, respectivamente. 
+*f(b):* Este término representa el valor de la función en el extremo izquierdo del intervalo b.
+
+*(f(a) + (4 * f((a+b)/2)) + f(b)):* Esta es la suma 
 
 Además tenemos:
  
