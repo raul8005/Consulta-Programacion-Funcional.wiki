@@ -1,6 +1,14 @@
                                                     *CONSULTA PROGRAMACION FUNCIONAL Y REACTIVA*
 
 *Pregunta Nro. 1*
+1. Crear una función con nombre (integracion) que use el método de Simpson para calcular el valor aproximado de cualquier función . Se recomienda analizar lo siguiente:
+
+¿El tipo de dato que devolverá la función integración?
+* La función integración devolverá un valor numérico que será de tipo Double.
+
+¿Cuáles son los parámetros que recibe la función?
+La función va a recibir 3 parámetros que son: 
+* "f" La función que se desea integrar y los límites inferior y superior de la integral definida "a" y "b".
 
 La finalidad de este código es implementar la regla de Simpson para aproximar la integral definida de una función en un intervalo dado
 
@@ -36,7 +44,6 @@ Donde:
 En resumen, así quedaría la regla se Simpson 1/3 en scala:
 
 ![image](https://github.com/raul8005/Consulta-Programacion-Funcional/assets/115649621/8a8109fa-712c-4e9c-9833-ca11125679cc)
-
 
 
 
