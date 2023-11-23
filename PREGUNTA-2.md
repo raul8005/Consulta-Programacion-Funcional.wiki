@@ -5,6 +5,9 @@
 
 Para resolver las integrales.
 
+![image](https://github.com/raul8005/Consulta-Programacion-Funcional/assets/115649621/57148dac-047d-4036-9178-f18a25f16181)
+
+
 1. Aquí se define una función (integral1) que toma un parámetro x de tipo Double y devuelve un resultado de tipo Double. 
 
 ![image](https://github.com/raul8005/Consulta-Programacion-Funcional/assets/115649621/a7a6422b-d259-4e08-82ea-d6049d2968ab)
