@@ -17,6 +17,7 @@ Primero transformamos la siguiente función de Integral de Simpson 1/3 a scala.
 
 ![image](https://github.com/raul8005/Consulta-Programacion-Funcional/assets/115649621/cfbfea04-cfd9-48ba-a4f2-d4c11c728c06)
 
+![image](https://github.com/raul8005/Consulta-Programacion-Funcional/assets/115649621/fa5d5be0-5650-4a9c-8fa0-320001d7a5f1)
 
 Ahora definimos función llamada integración que toma tres parámetros: una función f que toma un valor Double y devuelve un valor Double, y dos valores Double, a y b. La función devuelve un valor Double, que es la aproximación de la integral definida de f en el intervalo (a,b).
 
